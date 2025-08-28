@@ -1,4 +1,4 @@
-# user-scripts
+delete user-scripts
 
 [![JavaScript Style Guide][standard-image]][standard-url]
 
